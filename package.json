@@ -1,0 +1,26 @@
+{
+  "name": "task1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "rollup -c",
+    "start": "rollup -c -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@rollup/plugin-babel": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "rollup-plugin-livereload": "^2.0.5",
+    "rollup-plugin-styles": "^4.0.0"
+  },
+  "dependencies": {
+    "@rollup/plugin-image": "^3.0.3",
+    "rollup-plugin-serve": "^3.0.0"
+  }
+}
